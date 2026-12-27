@@ -239,3 +239,11 @@ button{font:inherit;color:inherit}
   .tt td::before{content:attr(data-l);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--grey-d);padding-top:3px}
   .page-head h1{font-size:clamp(2.1rem,9vw,3rem)}
 }
+
+/* ---------- concept demo strip ---------- */
+.concept-strip{background:var(--signal);color:var(--ink);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.concept-strip .wrap{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;justify-content:space-between;padding-block:8px}
+.concept-strip a{border-bottom:1px solid rgba(12,13,11,.5);padding-bottom:1px;white-space:nowrap}
+.concept-note{margin-top:16px;padding:14px 16px;border:1px solid var(--ink);background:var(--paper);font-size:.9rem;line-height:1.55;color:var(--ink)}
+.concept-note a{border-bottom:1px solid currentColor;font-weight:600}
+@media(max-width:560px){.concept-strip{font-size:.56rem;letter-spacing:.12em}}
